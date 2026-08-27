@@ -43,4 +43,5 @@ ampliando meus conhecimentos tanto em Front-end quanto em Back-end.
 
 * **E-mail:** leonardodejferreira@gmail.com
 * **LinkedIn:** [linkedin.com/in/leonardodejf](https://www.linkedin.com/in/leonardodejf)
+*  **dev.to:** [dev.to/leonardodejf](https://www.dev.to/leonardodejf)
 * **Localização:** São Paulo - SP
