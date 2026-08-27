@@ -1,36 +1,46 @@
-# Leonardo De Jesus Ferreira
+# Olá! Eu sou Leonardo De Jesus Ferreira 👋
 
-## Estudante de Análise e Desenvolvimento de Sistemas
+### 👨‍💻 Quem sou eu
 
----
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na 
+**Universidade Cruzeiro do Sul** e estou em busca da minha primeira oportunidade na área de TI.
 
-# Sobre mim
+Atualmente, estou estudando e aprimorando minhas habilidades em desenvolvimento 
+web, com foco em **HTML, CSS e JavaScript**.
 
-Sou estudante de Análise e Desenvolvimento de Sistemas (ADS).
+Tenho como objetivo continuar evoluindo profissionalmente e, futuramente, 
+me tornar um **desenvolvedor Full Stack**.
 
-Atualmente, estou buscando minha primeira oportunidade profissional na área de Tecnologia da Informação.
+### 🛠️ Linguagens e Ferramentas
 
----
+* **Front-end:** HTML
+* **Back-end:** Python
+* **Design:** Figma
+* **Versionamento:** Git
 
-# Formação
+Tenho experiência inicial com **Python e Git** e continuo estudando para 
+aprofundar meus conhecimentos e desenvolver projetos cada vez mais completos.
 
-## Universidade Cruzeiro do Sul
+### 📚 Atualmente estudando
 
-**Análise e Desenvolvimento de Sistemas**
+* Desenvolvimento Web
+* Python
+* Git e GitHub
+* Conceitos de desenvolvimento Full Stack
 
-Janeiro de 2026 - Dezembro de 2027
+Também realizei a **Imersão Dev com Google Gemini pela Alura**, 
+complementando minha formação na área de tecnologia.
 
----
+### 🚀 Objetivo profissional
 
-# Conhecimentos
+Meu objetivo é conquistar minha primeira oportunidade em TI, colocar 
+meus conhecimentos em prática e aprender cada vez mais com novos desafios.
 
-- HTML
-- CSS
+A longo prazo, quero me tornar um **desenvolvedor Full Stack**, 
+ampliando meus conhecimentos tanto em Front-end quanto em Back-end.
 
----
+### 📫 Como me encontrar
 
-# Cursos
-
-## Alura
-
-**Imersão Dev com Google Gemini**
+* **E-mail:** leonardodejferreira@gmail.com
+* **LinkedIn:** [linkedin.com/in/leonardodejf](https://www.linkedin.com/in/leonardodejf)
+* **Localização:** São Paulo - SP
